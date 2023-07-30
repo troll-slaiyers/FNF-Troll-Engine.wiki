@@ -23,4 +23,5 @@ function generateModchart()
 end
 ```
 When ran, this script looks like this:
-![test](https://github.com/riconuts/troll-engine/assets/12458328/66866e53-da1e-4955-958f-7867d73d65eb)
+
+![test](https://github.com/riconuts/troll-engine/assets/12458328/101048e4-03de-4f75-b6f1-e9dc9668d346)
