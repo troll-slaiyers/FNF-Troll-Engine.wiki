@@ -10,6 +10,9 @@ A modifier in this context, is something used to put effects on gameplay. This c
 Modifiers can be added to a song through scripting! ~~And eventually through the event system but that's not done yet!~~
 This is done through the engine's Modifier Manager system, available to HScript via the "modMgr" variable, which handles setting and easing modifiers, and queueing them up to be played on certain steps within a song.
 
+To make a modfile script, put a file in your song's folder and name it anything, but make sure it has the ".hscript" format, and open it.
+If lua is more your speed, you can also use the ".lua" format.
+
 A basic hscript modfile, or modchart, will look like this:
 ```haxe
 function generateModchart(){ // Older versions of the engine may use onCountdownStarted or postModifierRegister for modchart queueing
@@ -18,7 +21,7 @@ function generateModchart(){ // Older versions of the engine may use onCountdown
     // When wanting to target all players, you can omit the -1 aswell, so it ends up as just setValue("sudden", 1)/setPercent("sudden", 100)
 }
 ```
-and a lua one will look like this:
+And a lua one will look like this:
 ```lua
 function generateModchart()
     setPercent("sudden", 100, -1) -- This sets the "sudden" modifier to 100% for all players (-1)
@@ -68,6 +71,15 @@ function generateModchart(){
     modManager.queueEaseP(128, 144, "tipsy", 200, "quadOut", 0); // Eases the "tipsy" modifier to 200% on player 0 (boyfriend) starting at step 128 and ending at step 144, using the "quadOut" easing style.
     modManager.queueEaseP(128, 144, "drunk", 200, "backOut", 1); // Eases the "drunk" modifier to 200% on player 1 (dad) starting at step 128 and ending at step 144, using the "backOut" easing style.
 }
+```
+
+Or in lua:
+```lua
+function generateModchart()
+    queueSetP(128, "beat", 100) -- Sets the "beat" modifier to 100% on both players at step 128 (This can be found in the chart editor in the top left)
+    queueEaseP(128, 144, "tipsy", 200, "quadOut", 0) -- Eases the "tipsy" modifier to 200% on player 0 (boyfriend) starting at step 128 and ending at step 144, using the "quadOut" easing style.
+    queueEaseP(128, 144, "drunk", 200, "backOut", 1) -- Eases the "drunk" modifier to 200% on player 1 (dad) starting at step 128 and ending at step 144, using the "backOut" easing style.
+end
 ```
 
 The comments should explain what is going on here, and here's how it looks ingame:
