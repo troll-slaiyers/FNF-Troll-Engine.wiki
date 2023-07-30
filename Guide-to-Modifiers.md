@@ -24,4 +24,16 @@ end
 ```
 When ran, this script looks like this:
 
-![test](https://github.com/riconuts/troll-engine/assets/12458328/101048e4-03de-4f75-b6f1-e9dc9668d346)
+https://github.com/riconuts/troll-engine/assets/12458328/5d47eadf-2bc9-42ea-9cfe-592705c7c0d5
+
+Congratulations, you've written your first modfile!
+Modfiles are, in the end, just lines of modifiers being queued for the most part.
+
+
+### Useful resources
+- [0b5vr's Flip-Invert](https://0b5vr.com/flip-invert/) gives you the exact %s to set your modifiers to for specific column swaps or reverse scrolls.
+    - transformX/Y/Z and transform[column]X/Y/Z both exist to move entire columns, aswell. 
+- [TaroNuke's Wow It's Made series of streams](https://www.twitch.tv/videos/321383917) goes over making a whole modfile for NotITG from start to finish. Good resource for those wanting to learn how to make modcharts
+    - [Part 2](https://www.twitch.tv/videos/321386003)
+    - [Part 3](https://www.twitch.tv/videos/321379794)
+    - [Part 4](https://www.twitch.tv/videos/321380780)
