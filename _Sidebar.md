@@ -1,2 +1,2 @@
-**[Guide to Modifiers](https://github.com/riconuts/troll-engine/wiki/Guide-to-Modifiers)**
-    
+- **[Guide to Modifiers](https://github.com/riconuts/troll-engine/wiki/Guide-to-Modifiers)**
+    - [Acceleration](https://github.com/riconuts/troll-engine/wiki/Acceleration)
