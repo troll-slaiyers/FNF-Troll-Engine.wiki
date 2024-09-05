@@ -1,4 +1,3 @@
-# Mod Structuring
 
 Mods, or content, are structured a little differently here in Troll Engine. From here on in, instead of calling them mods I will be calling them content folders.
 
