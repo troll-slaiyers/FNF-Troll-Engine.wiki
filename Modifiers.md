@@ -12,7 +12,7 @@ This is a rundown of them all. Whenever a name has ${column}, replace it with th
  | fieldY |  |
  | fieldYaw |  |
  | fieldZ |  |
- | legacyZAxis |  |
+ | legacyZAxis | Set to 1 to use a 0-1 Z axis instead of 0-1280 |
  | centerrotateX | Rotates notes and receptors on the X axis with the origin at the middle of the screen |
  | centerrotateY | Rotates notes and receptors on the Y axis with the origin at the middle of the screen |
  | centerrotateZ | Rotates notes and receptors on the Z axis with the origin at the middle of the screen |
