@@ -9,10 +9,8 @@ Each folder is used as follows:
 - events: Event files. Each event should have a .hscript file, and a .txt file. The txt file is used for the description in the chart editor, and the hscript is used for the actual functionality.
 - fonts: Font files, pretty simple.
 - images: All images in the mod. Can also be used to replace images from the base engine.
-    - images/chapters: Icons for the chapters contained in the content folder
     - images/characters: Used for character spritesheets
     - images/icons: Used for character icons
-    - images/songs: Used for song popups
 - music: Non-gameplay related music (pause menu, game over, etc.)
 - notetypes: Script files related to note types
 - scripts: Scripts that should run on every song for this content folde.
@@ -21,10 +19,10 @@ Each folder is used as follows:
     - songs/<song>/Inst.ogg: The instrumental for the song. Make sure this is an ogg file!
     - songs/<song>/Voices.ogg: The voices for the song. Make sure this is an ogg file!
     - songs/<song>/<song>.json: The chart for the song
-    - songs/<song>/metadata.json: Contains information about who composed, charted and modcharted the song. Will probably be deprecated in the future, like events.json
-    - songs/<song>/events.json: Contains event data. Do not use this please, the events are saved in the normal json when you save the chart dont use events.json please
+    - songs/<song>/metadata.json: Contains information about who composed, charted and modcharted the song. 
+    - songs/<song>/events.json: Contains event data.
     - You can also have any amount of .hscript or .lua files named anything. These scripts will be ran whenever the song is played
-    ![An example of a song folder, including 2 hscript files, 1 lua file, a metadata file ](https://github.com/riconuts/troll-engine/assets/12458328/abf61a45-6354-42d5-b8d7-5a7469275ee2)
+    ![An example of a song folder, including 2 hscript files, 1 lua file, a metadata file ](https://github.com/riconuts/FNF-Troll-Engine/assets/12458328/abf61a45-6354-42d5-b8d7-5a7469275ee2)
 - sounds: All sound effects.
 - substates: HScript files used for custom substates.
 
