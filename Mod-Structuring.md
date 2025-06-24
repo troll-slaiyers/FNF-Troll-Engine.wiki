@@ -21,7 +21,7 @@ Each folder is used as follows:
     - songs/<song>/<song>.json: The chart for the song
     - songs/<song>/metadata.json: Contains information about who composed, charted and modcharted the song. 
     - songs/<song>/events.json: Contains event data.
-    - You can also have any amount of .hscript or .lua files named anything. These scripts will be ran whenever the song is played
+    - You can also have any amount of .hscript files named anything. These scripts will be ran whenever the song is played
     ![An example of a song folder, including 2 hscript files, 1 lua file, a metadata file ](https://github.com/riconuts/FNF-Troll-Engine/assets/12458328/abf61a45-6354-42d5-b8d7-5a7469275ee2)
 - sounds: All sound effects.
 - substates: HScript files used for custom substates.
