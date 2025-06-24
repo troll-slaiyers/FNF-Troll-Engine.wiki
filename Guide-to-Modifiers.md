@@ -8,10 +8,9 @@ A modifier in this context, is something used to put effects on gameplay. This c
 
 ## How do I add modifiers to a song?
 Modifiers can be added to a song through scripting! ~~And eventually through the event system but that's not done yet!~~
-This is done through the engine's Modifier Manager system, available to HScript via the "modMgr" variable, which handles setting and easing modifiers, and queueing them up to be played on certain steps within a song.
+This is done through the engine's Modifier Manager system, available to HScript via the `modManager` variable, which handles setting and easing modifiers, and queueing them up to be played on certain steps within a song.
 
 To make a modfile script, put a file in your song's folder and name it anything, but make sure it has the ".hscript" format, and open it.
-If lua is more your speed, you can also use the ".lua" format.
 
 A basic hscript modfile, or modchart, will look like this:
 ```haxe
@@ -20,14 +19,6 @@ function generateModchart(){ // Older versions of the engine may use onCountdown
     // You can also use modManager.setValue("sudden", 1, -1); for the same effect
     // When wanting to target all players, you can omit the -1 aswell, so it ends up as just setValue("sudden", 1)/setPercent("sudden", 100)
 }
-```
-And a lua one will look like this:
-```lua
-function generateModchart()
-    setPercent("sudden", 100, -1) -- This sets the "sudden" modifier to 100% for all players (-1)
-    -- You can also use setValue("sudden", 1, -1); for the same effect
-    -- When wanting to target all players, you can omit the -1 aswell, so it ends up as just setValue("sudden", 1)/setPercent("sudden", 100)
-end
 ```
 When ran, this script looks like this:
 
