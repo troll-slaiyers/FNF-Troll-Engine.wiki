@@ -1,4 +1,3 @@
-## Guide to Modifiers
 Want to learn how to spice up the gameplay? Wanna make the notes hide as they get closer to being hittable, or how about whole complex modfiles?
 This'll help you learn what a modifier is and how they're used in Troll Engine!
 
