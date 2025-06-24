@@ -79,9 +79,9 @@ This is a rundown of them all. Whenever a name has ${column}, replace it with th
  | schmovinTipsyZ |  |
  | schmovinTipsyZOffset |  |
  | schmovinTipsyZSpeed |  |
- | bounce |  |
- | bounceOffset |  |
- | bouncePeriod |  |
+ | bounce | Notes bounce to the right as they come towards the receptor. |
+ | bounceOffset | Offsets the phase of the bounce. |
+ | bouncePeriod | Affects the period of the bouncing. Positive numbers increase the period, while negative numbers decrease it. -100% disables the effect. |
  | bounceZ |  |
  | bounceZOffset |  |
  | bounceZPeriod |  |
@@ -104,7 +104,7 @@ This is a rundown of them all. Whenever a name has ${column}, replace it with th
  | square |  |
  | squareOffset |  |
  | squarePeriod |  |
- | tornado | Makes the arrows move as if they're spinning in a tornado |
+ | tornado | Makes the notes move as if they're spinning in a tornado |
  | tornadoOffset |  |
  | tornadoPeriod |  |
  | tornadoTan |  |
@@ -181,7 +181,7 @@ This is a rundown of them all. Whenever a name has ${column}, replace it with th
  | brake | Notes start off quicker, and decelerate towrads the receptors |
  | wave | Notes wave up and down while going towards the receptors |
  | wavePeriod |  |
- | bumpy |  |
+ | bumpy | Notes move back and forth on the Z-axis as they move towards the receptor. |
  | bumpy${column} |  |
  | bumpy${column}Offset |  |
  | bumpy${column}Period |  |
@@ -217,14 +217,14 @@ This is a rundown of them all. Whenever a name has ${column}, replace it with th
  | bumpyY${column}Period |  |
  | bumpyYOffset |  |
  | bumpyYPeriod |  |
- | drunk | Makes the receptors and notes sway back and forth horizontally |
+ | drunk | Moves the notes and receptors in a shifting sine wave. |
+ | drunkOffset | Shifts the phase of the wave for each column after the first. |
+ | drunkPeriod | Alters the period of the wave. Positive values decrease the period, while negative values increase it. |
+ | drunkSpeed | Speeds up the drunk effect by a multiplier. Positive numbers increase the speed, and negative numbers decrease it. (-100% disables the effect, 100% is 2x the speed) |
  | drunk${column} |  |
  | drunk${column}Offset |  |
  | drunk${column}Period |  |
  | drunk${column}Speed |  |
- | drunkOffset |  |
- | drunkPeriod |  |
- | drunkSpeed | Increases the speed of the 'drunk' modifier |
  | drunkTan |  |
  | drunkTan${column} |  |
  | drunkTan${column}Offset |  |
