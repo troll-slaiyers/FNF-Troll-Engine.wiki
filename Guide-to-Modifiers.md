@@ -63,15 +63,6 @@ function generateModchart(){
 }
 ```
 
-Or in lua:
-```lua
-function generateModchart()
-    queueSetP(128, "beat", 100) -- Sets the "beat" modifier to 100% on both players at step 128 (This can be found in the chart editor in the top left)
-    queueEaseP(128, 144, "tipsy", 200, "quadOut", 0) -- Eases the "tipsy" modifier to 200% on player 0 (boyfriend) starting at step 128 and ending at step 144, using the "quadOut" easing style.
-    queueEaseP(128, 144, "drunk", 200, "backOut", 1) -- Eases the "drunk" modifier to 200% on player 1 (dad) starting at step 128 and ending at step 144, using the "backOut" easing style.
-end
-```
-
 The comments should explain what is going on here, and here's how it looks ingame:
 
 https://github.com/riconuts/troll-engine/assets/12458328/aaad0ae8-fa76-4dd5-b0e2-9a21c353cfb8
