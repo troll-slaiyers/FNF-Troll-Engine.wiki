@@ -1,4 +1,3 @@
-# Acceleration
 These modifiers change how notes accelerate towards the receptors. This lets you have notes that speed up/slow down as they come towards the receptors
 
 ## Brake
