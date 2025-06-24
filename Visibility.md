@@ -1,4 +1,3 @@
-# Visibility
 These modifiers alter the visibility of gameplay elements.
 
 ## Alpha
