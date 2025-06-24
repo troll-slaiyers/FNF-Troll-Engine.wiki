@@ -1,6 +1,4 @@
-Troll Engine has an ITG-inspired modifier system. This allows you to apply modifiers which will change how notes and other objects behave. The modifiers can be assigned a number, usually a strength percentage. Each modifier can be applied to a player. (By default, 0 is the player ("boyfriend") and 1 is the opponent ("dad"))
-
-This is a rundown of them all. Whenever a name has ${column}, replace it with the receptor's number. 0 for left, 1 for down, 2 for up and 3 for right.
+This is a rundown of all of the available modifiers. Whenever a name has ${column}, replace it with the receptor's number. 0 for left, 1 for down, 2 for up and 3 for right.
  | Modifier ID | Description |
  | ----------- | ----------- |
  | ${column}Pitch |  |
