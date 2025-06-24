@@ -337,23 +337,23 @@ This is a rundown of them all. Whenever a name has ${column}, replace it with th
  | rotateX | Rotates notes and receptors on the X axis |
  | rotateY | Rotates notes and receptors on the Y axis |
  | rotateZ | Rotates notes and receptors on the Z axis |
- | alpha |  |
+ | alpha | Reduces the alpha of the notes, receptors and note splashes |
  | alpha${column} |  |
- | blink |  |
- | dark |  |
+ | blink | The notes blink on and off. |
+ | dark | Hides receptors, but not note splashes. From 0% - 50%, the receptors will glow white, and then from 50% - 100% they'll fade to invisible. |
  | dark${column} |  |
  | darkSplashes |  |
- | hidden |  |
- | hiddenOffset |  |
- | hideDarkGlow |  |
- | hideStealthGlow |  |
- | noteAlpha |  |
+ | hidden | Notes start visible and disappear around the middle of the field. |
+ | hiddenOffset | Offsets the point where notes disappear when Hidden is on. Positive values move it down the screen, and negative numbers move it up. |
+ | hideDarkGlow | Makes it so Dark fades from 0% - 100% with no glow, instead of from 50% - 100% |
+ | hideStealthGlow | Makes it so Stealth, Blink, Hidden and Sudden fades from 0% - 100% with no glow, instead of from 50% - 100% |
+ | noteAlpha | Reduces the alpha of the notes |
  | noteAlpha${column} |  |
- | stealth |  |
- | stealthPastReceptors |  |
- | sudden |  |
- | suddenOffset |  |
- | vanish |  |
+ | stealth | Hides notes. From 0% - 50%, the notes will glow white, and then from 50% - 100% they'll fade to invisible. |
+ | stealthPastReceptors | When enabled, Stealth, Blink, Hidden and Sudden will continue to work, even once the notes pass the receptors. |
+ | sudden | Notes start invisible and appear around the middle of the field. |
+ | suddenOffset | Offsets the point where notes appear when Sudden is on. Positive values move it down the screen, and negative numbers move it up. |
+ | vanish | The notes disappear at the bottom of the field, then reappear towards the top.  |
  | confusion | Sets the angle of all notes and receptors |
  | confusion${column} | Sets the angle of the notes and receptors with the specified direction |
  | confusionOffset |  |
