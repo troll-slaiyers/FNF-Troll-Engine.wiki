@@ -1,4 +1,3 @@
-# Path modifiers
 Path modifiers change how the notes move towards the receptors, alongside sometimes changing the receptor positions too (i.e Drunk)
 
 ## Drunk
