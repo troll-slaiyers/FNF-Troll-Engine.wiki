@@ -33,7 +33,7 @@ That is where the queueEase and queueSet functions are useful! (And the **P**erc
 These functions are used to queue modifiers to change during a song to make full modfiles! These are the backbone of any modfile!
 
 queueSet is called with the following arguments:
-### modManager.queueSet(executionStep: Float, modName: String, value: Float, ?player: Int = -1)
+### ``modManager.queueSet(executionStep: Float, modName: String, value: Float, ?player: Int = -1)``
 With each argument like so:
 - `executionStep` - When the modifier should be set
 - `modName` - The modifier to be set
@@ -41,7 +41,7 @@ With each argument like so:
 - `player` - Which player should have the modifier set. Defaults to -1 (both players)
 
 and queueEase is called like:
-### modManager.queueEase(startStep: Float, endStep: Float, modName: String, value: Float, ?style:String, ?player: Int = -1, ?startVal: Float)
+### ``modManager.queueEase(startStep: Float, endStep: Float, modName: String, value: Float, ?style:String, ?player: Int = -1, ?startVal: Float)``
 With each argument like so:
 - `startStep` - When the modifier should start easing into `value`
 - `endStep` - When the modifier should finish easing into `value`
