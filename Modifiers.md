@@ -1,7 +1,9 @@
 This is a rundown of all of the available modifiers.  
 
-Whenever a name has ${column}, replace it with the receptor's number.  
-(0 for left, 1 for down, 2 for up, 3 for right. Replace with nothing to apply to all receptors)
+Whenever a name has ${column}, replace it with the number of the receptor you want to affect.  
+0 for left, 1 for down, 2 for up, 3 for right. Replace with nothing to apply to all receptors  
+For example: `transform${column}X` would be `transform0X`, `transform1X`, `transform2X`, `transform3X` or `transformX`
+
  | Name | Description |
  | ---- | ----------- |
  | ${column}Pitch |  |
