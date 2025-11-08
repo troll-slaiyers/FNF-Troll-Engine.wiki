@@ -282,6 +282,6 @@ For example: `transform${column}X` would be `transform0X`, `transform1X`, `trans
  | receptor${column}Angle | Sets the angle of the receptor with the specified direction |
  | receptor${column}AngleX |  |
  | receptor${column}AngleY |  |
- | roll | Makes the note spin (roll) as they travel towards the receptors |
- | twirl | Makes the note spin (yaw) as they travel towards the receptors |
- | dizzy | Makes the note spin (pitch) as they travel towards the receptors |
+ | roll | Makes the notes spin (roll) as they travel towards the receptors |
+ | twirl | Makes the notes spin (yaw) as they travel towards the receptors |
+ | dizzy | Makes the notes spin (pitch) as they travel towards the receptors |
