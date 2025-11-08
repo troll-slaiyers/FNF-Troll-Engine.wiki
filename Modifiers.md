@@ -276,12 +276,12 @@ For example: `transform${column}X` would be `transform0X`, `transform1X`, `trans
  | confusionXOffset${column} |  |
  | confusionY${column} |  |
  | confusionYOffset${column} |  |
- | dizzy |  |
  | note${column}Angle | Sets the angle of the notes with the specified direction |
  | note${column}AngleX |  |
  | note${column}AngleY |  |
  | receptor${column}Angle | Sets the angle of the receptor with the specified direction |
  | receptor${column}AngleX |  |
  | receptor${column}AngleY |  |
- | roll |  |
- | twirl |  |
+ | roll | Makes the note spin (roll) as they travel towards the receptors |
+ | twirl | Makes the note spin (yaw) as they travel towards the receptors |
+ | dizzy | Makes the note spin (pitch) as they travel towards the receptors |
