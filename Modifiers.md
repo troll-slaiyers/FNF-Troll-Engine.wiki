@@ -4,6 +4,8 @@ Whenever a name has ${column}, replace it with the number of the receptor you wa
 0 for left, 1 for down, 2 for up, 3 for right. Replace with nothing to apply to all receptors  
 For example: `transform${column}X` would be `transform0X`, `transform1X`, `transform2X`, `transform3X` or `transformX`
 
+For angles, values are expected to be in degrees.
+
  | Name | Description |
  | ---- | ----------- |
  | ${column}Pitch |  |
