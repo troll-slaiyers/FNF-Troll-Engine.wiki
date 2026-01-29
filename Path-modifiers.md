@@ -1,7 +1,7 @@
 Path modifiers change how the notes move towards the receptors, alongside sometimes changing the receptor positions too (i.e Drunk)
 
 ## Drunk
-Moves the notes and receptors in a shifting sine wave. Variants exist for the Y and Z axis.
+Moves the notes and receptors in a shifting sine wave. Variants exist for the Y and Z axis and targeting specific columns.
 
 ModNames: `drunk`, `drunkY`, `drunkZ`
 
@@ -58,4 +58,3 @@ ModName: `bumpy`, `bumpyX`, `bumpyY`
 https://github.com/riconuts/troll-engine/assets/12458328/c16812b5-419b-491a-9c72-3dffe487abca
 
 
-TODO: finish later
