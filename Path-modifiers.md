@@ -40,6 +40,7 @@ Has the same submods as drunk, just with schmovin prefixed. They function in the
 Moves the notes in a stepped, blocky-looking sine wave. Has a variant for the Z axis. 
 
 ModNames: `digital`, `digitalZ`
+
 https://github.com/user-attachments/assets/727167dd-d0cb-4a03-87f7-6376983a0440
 
 SubMods:
