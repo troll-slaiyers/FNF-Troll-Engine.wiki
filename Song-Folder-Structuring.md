@@ -16,7 +16,7 @@ For reference, here's an example of a song folder, more details on each componen
 
   ![Song Tab](https://github.com/user-attachments/assets/cb3a2010-4b0a-44c8-a803-ce18889836bc)
 
-  The naming of chart files is `<songId>-<chartId>.json`, except for the case of the '`normal`' chart, in which case the file name must be `<songId>.json`  
+  The naming of chart files is `<songId>-<chartId>.json`, except for the case of the '`normal`' chart, in which case the file name must be `<songId>.json` (This is a legacy FNF remnant >.<)  
 
 ### Events file
   A song can have a *singular* `events.json` file, which contains event data that will be loaded alongside any of the chart's events.  
