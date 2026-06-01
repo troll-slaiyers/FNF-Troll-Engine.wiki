@@ -15,7 +15,7 @@ Each folder is used as follows:
 - notetypes: Script files related to note types
 - scripts: Scripts that run on every song for this content folder.
 - shaders: Shader files. Make sure to use the proper file format (.frag for fragment shaders and .vert for vertex shaders)
-- songs: Song folders used for gameplay. Charts and audio files should go in these folders, more info about it on the [song folder structure page](https://github.com/troll-slaiyers/FNF-Troll-Engine/wiki/Song-Folder-Structuring).
+- songs: Song folders used for gameplay. Full details about what goes on a song folder in the [song folder structure page](https://github.com/troll-slaiyers/FNF-Troll-Engine/wiki/Song-Folder-Structuring).
 - sounds: All sound effects. Make sure these are `ogg` files!
 - states: HScript files used for custom states.
 
