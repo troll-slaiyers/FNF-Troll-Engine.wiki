@@ -1,8 +1,9 @@
 A song folder can contain audio files, charts, scripts, an events and metadata files.  
-
 The path of a song folder should be `content/<folderId>/songs/<songId>`  
-For reference, here's an example of a song folder, more details on each component down below ^.^  
-![Example](https://github.com/user-attachments/assets/1f0e10f7-5fb3-4cdb-93d5-837ff51e47b2)
+
+Here's an example of a song folder, where `<folderId>` would be `base-game` and `<songId>` would be `tutorial`  
+Details about every song folder component down below ^.^  
+![Song folder example](https://github.com/user-attachments/assets/1f0e10f7-5fb3-4cdb-93d5-837ff51e47b2)
 
 ### Audio files
   Like every other sound, song audio files must be in `ogg` format for the engine to read them.  
