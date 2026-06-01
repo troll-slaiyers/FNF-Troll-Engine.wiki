@@ -6,7 +6,7 @@ For reference, here's an example of a song folder, more details on each componen
 
 ### Audio files
   Like every other sound, song audio files must be in `ogg` format for the engine to read them.  
-  Usage and loading of audio files is defined by the chart file's track data, and can be modified through the `Edit Tracks` button tab on the chart editor.    
+  Usage and loading of audio files is defined by the chart file's track data, and can be modified through the `Edit Tracks` button on the chart editor.    
 
   ![Edit Tracks Tab](https://github.com/user-attachments/assets/d3bdca1b-7fde-4d90-912a-c6a50ddc62a4)
 
@@ -35,5 +35,5 @@ For reference, here's an example of a song folder, more details on each componen
   
   ![Metadata Tab](https://github.com/user-attachments/assets/b34cea4e-9469-4e0f-9c80-3d491871b942)
 
-  A song can have a single `metadata.json` file, which will be used for every one of its songs.  
-  However, you can also name a `metadata-<chartId>.json` file, which will fully override the data from the `metadata.json` file for a specific chart.
+  A song can have a single `metadata.json` file, which will be used for every one of its charts.  
+  However, you can also make a metadata named as `metadata-<chartId>.json`, which will fully override the data from the `metadata.json` file for that specific chart.
