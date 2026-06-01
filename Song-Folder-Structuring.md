@@ -36,4 +36,4 @@ For reference, here's an example of a song folder, more details on each componen
 ### Script files
   Song script files are scripts that run whenever a chart from the song is played.  
   Like every other script these must have the `hscript` or `hxs` extension to be read by the engine.  
-  Other than their file extension song scripts can have any name, as these scripts are not chart specific.
+  Other than their file extension, song scripts can have any name, since they are not chart specific.
