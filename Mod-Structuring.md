@@ -13,17 +13,10 @@ Each folder is used as follows:
     - images/icons: Used for character icons
 - music: Non-gameplay related music (pause menu, game over, etc.)
 - notetypes: Script files related to note types
-- scripts: Scripts that should run on every song for this content folde.
+- scripts: Scripts that should run on every song for this content folder.
 - shaders: Shader files. Make sure to use the proper file format (.frag for fragment shaders and .vert for vertex shaders)
-- songs: Songs used for gameplay. Charts, etc should go here
-    - songs/\<songId>/Inst.ogg: The instrumental for the song. Make sure this is an ogg file!
-    - songs/\<songId>/Voices.ogg: The voices for the song. Make sure this is an ogg file!
-    - songs/\<songId>/\<songId>.json: The chart for the song
-    - songs/\<songId>/metadata.json: Contains information about who composed, charted and modcharted the song. 
-    - songs/\<songId>/events.json: Contains event data.
-    - You can also have any amount of .hscript files named anything. These scripts will be ran whenever the song is played
-    ![An example of a song folder, including 2 hscript files, 1 lua file, a metadata file ](https://github.com/riconuts/FNF-Troll-Engine/assets/12458328/abf61a45-6354-42d5-b8d7-5a7469275ee2)
-- sounds: All sound effects.
+- songs: Song folders used for gameplay. Charts and audio files should go in these folders, more info about it on the [song folder structure page](https://github.com/troll-slaiyers/FNF-Troll-Engine/wiki/Song-Folder-Structuring).
+- sounds: All sound effects. Make sure these are `ogg` files!
 - states: HScript files used for custom states.
 
 TODO: add an example metadata.json im going to bed
